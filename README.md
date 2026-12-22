@@ -30,7 +30,7 @@
 | Project | Highlights | Tech Stack |
 |---|---|---|
 | ✨ [**Interactive 3D AI Portfolio**](https://buthainajamalmohsen.github.io/buthaina-portfolio/) | Real-time 78,000-particle WebGL bust + bilingual (EN/AR) **Buthaina AI** assistant grounded strictly in verified CV data | `Three.js` `GLSL` `WebGL` `JavaScript` `Speech API` |
-| 🏦 **Sentibank** *(Grade: 94)* | AI-powered customer sentiment monitoring for Palestine Islamic Bank with a multi-model Arabic NLP fallback chain | `FastAPI` `React` `TypeScript` `Node.js` `Supabase` `WhatsApp Cloud API` `Gemini` `DeepSeek` `CAMeL-BERT` |
+| 🏦 [**Sentibank**](https://github.com/buthainajamalmohsen/senitbankps) *(Grade: 94)* | AI-powered customer sentiment monitoring for Palestine Islamic Bank with a multi-model Arabic NLP fallback chain | `FastAPI` `React` `TypeScript` `Node.js` `Supabase` `WhatsApp Cloud API` `Gemini` `DeepSeek` `CAMeL-BERT` |
 | 🦷 **Dental Curriculum AI & Semantic Search** | Automated course authoring engine (70%+ faster) & hybrid vector + lexical search at Venda Dental | `Python` `FastAPI` `Groq API` `Next.js` `PostgreSQL` `AWS` |
 | 🔐 **Enterprise Banking Portal** | Internal web tooling for operational workflows and Active Directory–aligned access control | `Laravel` `PHP` `MySQL` `Active Directory` |
 | 📚 **Shelfie** | Reading list mobile application | `React Native` `Expo` `Expo Router` |
