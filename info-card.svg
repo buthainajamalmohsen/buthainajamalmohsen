@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 388" width="520" height="388">
+  <defs>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e62345"/>
+      <stop offset="100%" stop-color="#ff6b85"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Courier New", monospace; }
+      .key { fill: #ff6b85; font-size: 12.2px; font-weight: 700; }
+      .val { fill: #e6e6ee; font-size: 12.2px; }
+      .muted { fill: #8e8e9c; font-size: 11.2px; }
+      .dim { fill: #5e5e6e; font-size: 11px; }
+      .green { fill: #22c55e; font-size: 12px; font-weight: 700; }
+    </style>
+  </defs>
+
+  <rect width="520" height="388" rx="14" fill="#0b0b10" stroke="#262632" stroke-width="1.5"/>
+
+  <!-- Window chrome -->
+  <circle cx="22" cy="16" r="4.5" fill="#ff5f56"/>
+  <circle cx="36" cy="16" r="4.5" fill="#ffbd2e"/>
+  <circle cx="50" cy="16" r="4.5" fill="#27c93f"/>
+  <text x="260" y="20" text-anchor="middle" class="mono muted">buthaina@jerusalem: ~</text>
+  <rect x="0" y="30" width="520" height="1" fill="#1e1e28"/>
+
+  <!-- Prompt header -->
+  <text x="24" y="58" class="mono green">buthaina@github</text>
+  <text x="143" y="58" class="mono dim">~</text>
+  <text x="157" y="58" class="mono key">$</text>
+  <text x="171" y="58" class="mono val">whoami --verbose</text>
+  <rect x="24" y="68" width="472" height="1.5" fill="url(#accent)" opacity="0.65"/>
+
+  <!-- Key / Value rows -->
+  <text x="24" y="96" class="mono key">Name</text>
+  <text x="136" y="96" class="mono val">Buthaina Mohsen</text>
+
+  <text x="24" y="120" class="mono key">Role</text>
+  <text x="136" y="120" class="mono val">AI, Software &amp; Infrastructure Engineer</text>
+
+  <text x="24" y="144" class="mono key">Location</text>
+  <text x="136" y="144" class="mono val">Abu Dis, Jerusalem, Palestine</text>
+
+  <text x="24" y="168" class="mono key">Education</text>
+  <text x="136" y="168" class="mono val">B.Sc. IT (Dual Studies) · Al-Quds Univ (85%)</text>
+
+  <rect x="24" y="182" width="472" height="1" fill="#1e1e28"/>
+
+  <text x="24" y="206" class="mono key">Banking</text>
+  <text x="136" y="206" class="mono val">Palestine Islamic Bank · 4 yrs · 5 phases</text>
+
+  <text x="24" y="230" class="mono key">AI R&amp;D</text>
+  <text x="136" y="230" class="mono val">Venda Dental · Groq API + Hybrid Search</text>
+
+  <text x="24" y="254" class="mono key">Grad Project</text>
+  <text x="136" y="254" class="mono val">Sentibank (Grade: 94/100) · Arabic NLP</text>
+
+  <text x="24" y="278" class="mono key">Leadership</text>
+  <text x="136" y="278" class="mono val">Ana Jawwal 15 · Acting Media Leader</text>
+
+  <rect x="24" y="292" width="472" height="1" fill="#1e1e28"/>
+
+  <text x="24" y="316" class="mono key">Core Stack</text>
+  <text x="136" y="316" class="mono val">Python · FastAPI · Next.js · React · TS</text>
+  <text x="136" y="336" class="mono val">Oracle 19c · Cisco SD-WAN/ISE · Three.js</text>
+
+  <text x="24" y="366" class="mono green">Status</text>
+  <circle cx="141" cy="362" r="4" fill="#22c55e"/>
+  <text x="152" y="366" class="mono val">Open to full-time AI / Software / IT roles</text>
+</svg>
